@@ -9,7 +9,7 @@ Uso:
     python3 revisar.py texto.md --json
     cat texto.txt | python3 revisar.py -
 
-Sin dependencias externas. Python 3.8 o superior.
+Sin dependencias externas. Python 3.10 o superior.
 Código de salida: 0 sin avisos de severidad alta, 1 si hay alguno, 2 si hay un error de uso.
 
 Los códigos HZ-xx corresponden a references/patrones.md.

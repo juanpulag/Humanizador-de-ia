@@ -13,7 +13,7 @@ Todos los cambios relevantes del proyecto se registran en este archivo. El forma
 - HZ-85: encabezados de plantilla ("Conclusión", "¿Por qué es importante?", "Puntos clave").
 - HZ-86: línea de "Asunto:" pegada en el texto.
 - Nota sobre el vocabulario de IA que cambia con cada generación de modelos.
-- Pruebas unitarias del revisor e integración continua con GitHub Actions (Python 3.8 y 3.12).
+- Pruebas unitarias del revisor e integración continua con GitHub Actions (Python 3.10 y 3.13).
 - Plantillas de issues para patrones nuevos y falsos positivos, plantilla de pull request, guía de contribución y código de conducta.
 
 ### Cambiado

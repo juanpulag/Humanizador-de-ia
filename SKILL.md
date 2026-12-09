@@ -63,7 +63,7 @@ python3 scripts/revisar.py texto.md --json
 cat texto.txt | python3 scripts/revisar.py -
 ```
 
-No tiene dependencias externas (Python 3.8 o superior). Devuelve los avisos por código, con el fragmento y la línea, un índice de densidad de patrones por cada 1000 palabras y código de salida 1 si hay avisos de severidad alta.
+No tiene dependencias externas (Python 3.10 o superior). Devuelve los avisos por código, con el fragmento y la línea, un índice de densidad de patrones por cada 1000 palabras y código de salida 1 si hay avisos de severidad alta.
 
 El revisor detecta lo que se puede detectar con reglas: frases, vocabulario, puntuación, ritmo, repeticiones. No detecta molde de párrafo, simetría entre secciones, aforismos nuevos ni el tono. Esos los revisas tú leyendo. Un texto sin avisos del revisor no está terminado hasta pasar tu lectura.
 

@@ -2,7 +2,7 @@
 
 [![Pruebas](https://github.com/juanpulag/Humanizador-de-ia/actions/workflows/pruebas.yml/badge.svg)](https://github.com/juanpulag/Humanizador-de-ia/actions/workflows/pruebas.yml)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
-![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Idioma: español](https://img.shields.io/badge/idioma-espa%C3%B1ol-red.svg)
 ![Patrones: 86](https://img.shields.io/badge/patrones-86-green.svg)
 
@@ -97,7 +97,7 @@ Modos de trabajo:
 
 ## Revisor automático
 
-[`scripts/revisar.py`](scripts/revisar.py) revisa un texto con reglas. No necesita instalar nada (Python 3.8 o superior):
+[`scripts/revisar.py`](scripts/revisar.py) revisa un texto con reglas. No necesita instalar nada (Python 3.10 o superior):
 
 ```bash
 python3 scripts/revisar.py articulo.md

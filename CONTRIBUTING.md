@@ -42,7 +42,7 @@ Reglas de numeración:
 
 - Cada detección nueva lleva una prueba en `tests/test_revisar.py` y, si hace falta, un archivo en `tests/fixtures/`.
 - Agrega también un caso de falso positivo: una frase normal que **no** debe dispararla.
-- El script no usa dependencias externas y debe funcionar con Python 3.8.
+- El script no usa dependencias externas y debe funcionar con Python 3.10.
 - Las expresiones regulares se escriben sobre texto en minúsculas y sin tildes (función `plano`).
 
 Para correr las pruebas:
