@@ -1,0 +1,16 @@
+{
+  "proyecto": "Nombre del cliente o proyecto",
+  "tratamiento": "tu",
+  "prohibidas": [
+    "revoluciona",
+    "distribuidor autorizado",
+    "barato"
+  ],
+  "permitidas": [
+    "clave de acceso"
+  ],
+  "oracion_promedio": [15, 22],
+  "oracion_maxima": 35,
+  "parrafo_max_oraciones": 4,
+  "raya_permitida": false
+}

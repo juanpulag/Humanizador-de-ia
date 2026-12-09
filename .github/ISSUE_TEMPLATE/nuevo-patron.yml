@@ -1,0 +1,50 @@
+name: Proponer un patrón nuevo
+description: Una frase, estructura o hábito que delata texto generado por IA en español y no está en el catálogo.
+title: "[Patrón] "
+labels: ["patrón nuevo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar el catálogo. Antes de abrir el issue, revisa que el patrón no esté ya en `references/patrones.md` con otro nombre.
+  - type: input
+    id: frase
+    attributes:
+      label: Frase o estructura
+      description: Escríbela como aparece, con sus variantes si las conoces.
+      placeholder: 'Ej.: "Lo que casi nadie te dice sobre…"'
+    validations:
+      required: true
+  - type: textarea
+    id: ejemplos
+    attributes:
+      label: Ejemplos reales
+      description: Dos o tres ejemplos tomados de textos generados (sin datos personales).
+    validations:
+      required: true
+  - type: textarea
+    id: por-que
+    attributes:
+      label: Por qué delata
+      description: Qué hace el patrón y por qué una persona rara vez escribe así.
+    validations:
+      required: true
+  - type: textarea
+    id: reescritura
+    attributes:
+      label: Propuesta de reescritura
+      description: Cómo quedaría el ejemplo sin el patrón, sin agregar datos nuevos.
+  - type: dropdown
+    id: severidad
+    attributes:
+      label: Severidad sugerida
+      options:
+        - Alta (casi nunca lo escribe una persona)
+        - Media (delata cuando se repite)
+        - Baja (solo cuenta en racimo)
+  - type: input
+    id: variante
+    attributes:
+      label: Variante del español
+      description: ¿Es general o propio de un país o región?
+      placeholder: General, Colombia, México, España…

@@ -1,0 +1,31 @@
+name: Reportar un falso positivo
+description: El revisor o el skill marcaron como IA un texto que es humano o un uso correcto del español.
+title: "[Falso positivo] "
+labels: ["falso positivo"]
+body:
+  - type: input
+    id: codigo
+    attributes:
+      label: Código del aviso
+      placeholder: HZ-10
+    validations:
+      required: true
+  - type: textarea
+    id: texto
+    attributes:
+      label: Texto que disparó el aviso
+      description: Pega la oración o el párrafo (sin datos personales).
+    validations:
+      required: true
+  - type: textarea
+    id: por-que
+    attributes:
+      label: Por qué es un uso correcto
+      description: Contexto, norma (RAE, Fundéu) o variante regional que lo justifica.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Humanizar
+      placeholder: 1.1.0
