@@ -1,6 +1,6 @@
 # Catálogo de patrones de escritura automática en español
 
-Catálogo de patrones que delatan texto generado por modelos de lenguaje en español. Los ejemplos vienen de sectores distintos (finanzas, salud, tecnología, turismo, servicios, comercio) porque los patrones son transversales. Cada patrón tiene un código (HZ-01, HZ-02…) para citarlo al corregir y un nivel de severidad:
+Catálogo de patrones que delatan texto generado por modelos de lenguaje en español. Los ejemplos vienen de sectores distintos (salud, finanzas, tecnología, turismo, legal, educación, comercio y descanso) porque los patrones son transversales. Cada patrón tiene un código (HZ-01, HZ-02…) para citarlo al corregir y un nivel de severidad:
 
 - **Alta:** casi nunca la usa una persona en un texto editado. Se corrige siempre.
 - **Media:** delata cuando se repite o aparece junto a otros patrones. Se corrige si hay más de una aparición o si forma racimo.
@@ -75,8 +75,8 @@ Escena hipotética genérica para enganchar.
 
 Señales: *imagina que*, *imagina por un momento*, *piénsalo así*, *visualiza esto*, *¿te imaginas…?*
 
-Mal: *"Imagina despertarte cada mañana lleno de energía."*
-Bien: abrir con la situación concreta del lector o con el dato. *"Si tu factura de luz subió y no cambiaste nada en la casa, revisa primero la nevera."*
+Mal: *"Imagina hablar inglés con fluidez en solo tres meses."*
+Bien: abrir con la situación concreta del lector o con el dato. *"Si entiendes las series en inglés pero te bloqueas al hablar, lo que más te ayuda es practicar conversación en voz alta."*
 
 ### HZ-06 · Empatía de plantilla · Media
 
@@ -244,8 +244,8 @@ El modelo evita "ser", "estar" y "tener" con construcciones pomposas.
 
 Señales: *se erige como*, *se posiciona como*, *funge como*, *se consolida como*, *constituye*, *representa* (en vez de "es"), *se presenta como*, *cuenta con* (en vez de "tiene"), *ofrece* (en vez de "tiene").
 
-Mal: *"Este modelo se erige como una opción robusta que cuenta con tres capas."*
-Bien: *"Este modelo tiene tres capas."*
+Mal: *"Esta cláusula se erige como una garantía robusta que cuenta con tres excepciones."*
+Bien: *"Esta cláusula tiene tres excepciones."*
 
 ### HZ-30 · Gerundios encadenados · Alta
 
@@ -278,9 +278,15 @@ Cambiar la palabra en cada mención para no repetir: *la aplicación… la herra
 
 *sin duda, definitivamente, absolutamente, indudablemente, sin lugar a dudas, siempre, nunca, jamás, el mejor, garantizado, cien por ciento*. En salud, finanzas o temas legales son además un riesgo de precisión.
 
+Mal: *"Este tratamiento elimina el dolor de rodilla, sin duda y para siempre."*
+Bien: *"Este tratamiento puede reducir el dolor de rodilla. Los resultados varían entre pacientes."*
+
 ### HZ-36 · Cobertura excesiva · Media
 
 Lo contrario del absolutismo: *podría potencialmente*, *en cierta medida podría*, *de alguna manera*, *en algunos casos podría llegar a*, *parecería ser que*. Una cautela basta: *"puede afectar"*.
+
+Mal: *"Firmar este documento podría potencialmente, en cierta medida, generar obligaciones."*
+Bien: *"Firmar este documento puede generar obligaciones para ti."*
 
 ---
 
@@ -347,6 +353,9 @@ Podría abrir el texto de cualquier marca. La primera oración responde la pregu
 *En este artículo te contamos*, *a continuación*, *veamos*, *exploremos*, *vamos a ver*, *te explicamos todo lo que necesitas saber*, *sin más preámbulos*, *empecemos*, *como veremos más adelante*, *en el siguiente apartado*.
 
 Una sola frase de ruta al final de la introducción puede servir en una guía larga. Más de una es relleno.
+
+Mal: *"En este curso vamos a explorar todo lo que necesitas saber sobre Excel."*
+Bien: *"En este curso aprendes a armar tablas dinámicas y fórmulas de búsqueda en Excel."*
 
 ### HZ-47 · Encabezado fragmentado · Media
 

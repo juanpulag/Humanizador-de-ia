@@ -18,7 +18,7 @@ Todos los cambios relevantes del proyecto se registran en este archivo. El forma
 
 ### Cambiado
 
-- Ejemplos del catálogo de sectores variados (finanzas, salud, tecnología, turismo, servicios, comercio) en lugar de un solo sector.
+- Ejemplos del catálogo de sectores variados (salud, finanzas, tecnología, turismo, legal, educación, comercio y descanso) en lugar de un solo sector. Se agregaron ejemplos a HZ-35, HZ-36 y HZ-46.
 - Los avisos de configuración se separan en `CFG-MARCA`, `CFG-TRATO` y `CFG-RITMO`.
 - El proceso de auditoría del skill incluye la verificación de fuentes.
 
