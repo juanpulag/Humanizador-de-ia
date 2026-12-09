@@ -1,0 +1,36 @@
+name: Pruebas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Pruebas del revisor
+        run: python -m unittest discover -s tests -v
+
+      - name: Sin raya ni semirraya en la documentación
+        run: |
+          if grep -rnP '\x{2014}|\x{2013}' --include='*.md' --exclude-dir=tests .; then
+            echo "La documentación contiene raya o semirraya. Usa coma, punto, dos puntos o paréntesis."
+            exit 1
+          fi
+
+      - name: El skill tiene frontmatter válido
+        run: |
+          head -1 SKILL.md | grep -q '^---$'
+          grep -q '^name: humanizar$' SKILL.md
+          grep -q '^description:' SKILL.md
